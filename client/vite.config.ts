@@ -8,6 +8,8 @@ export default defineConfig({
   server: {
     host: true,
     port: 5173,
+    // Vite 6 blocks unknown Host headers (e.g. Cursor Cloud port forwarding).
+    allowedHosts: true,
     proxy: {
       "/api": {
         target: API_TARGET,
