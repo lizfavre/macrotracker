@@ -15,3 +15,6 @@ server/data/*.db-shm
 # Vite
 client/dist/
 .vite/
+
+# TS build info
+*.tsbuildinfo
